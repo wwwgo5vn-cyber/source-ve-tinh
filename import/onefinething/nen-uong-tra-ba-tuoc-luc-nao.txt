@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Tìm hiểu cách chọn thời điểm uống Earl Grey theo giờ ngủ thực tế, lịch làm việc và lượng caffeine trong ngày. -->
 <!-- cover: /images/nen-uong-tra-ba-tuoc-luc-nao-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Nên uống Earl Grey lúc nào?|Buổi sáng là lựa chọn khởi đầu phù hợp với người lo khó ngủ., Ngủ lúc 23h nên dừng trà lúc nào?|Có thể thử dừng trước 15h rồi điều chỉnh theo phản ứng., Có cần bỏ trà hoàn toàn không?|Không nhất thiết nhưng nên giảm hoặc tránh caffeine nếu giấc ngủ bị ảnh hưởng., Làm ca đêm nên uống lúc nào?|Tính ngược từ giờ ngủ thực tế thay vì giờ trên đồng hồ. -->
 
 # Nên uống trà bá tước lúc nào? Cách chọn giờ uống phù hợp với nhịp sinh hoạt

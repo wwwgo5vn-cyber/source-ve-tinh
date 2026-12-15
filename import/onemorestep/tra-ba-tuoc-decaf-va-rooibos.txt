@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Phân biệt Earl Grey khử caffeine với rooibos hương bergamot, cách đọc nhãn và chọn trà theo khẩu vị, thời điểm uống. -->
 <!-- cover: /images/tra-ba-tuoc-decaf-va-rooibos-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Earl Grey decaf có caffeine không?|Có thể còn một lượng nhỏ., Rooibos bergamot có caffeine không?|Rooibos nguyên chất không có caffeine tự nhiên nhưng cần kiểm tra hỗn hợp., Decaf có vị giống Earl Grey thường không?|Tùy trà nền và cách chế biến., Trà không caffeine có chữa mất ngủ không?|Không nên xem trà là phương pháp điều trị mất ngủ. -->
 
 # Trà bá tước decaf và rooibos bergamot: Chọn loại nào khi muốn hạn chế caffeine?

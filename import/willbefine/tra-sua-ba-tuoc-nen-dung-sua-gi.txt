@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Phân tích cách chọn sữa để giữ hương Earl Grey, cân bằng độ béo và độ ngọt, đọc nhãn và thử công thức tại nhà. -->
 <!-- cover: /images/tra-sua-ba-tuoc-nen-dung-sua-gi-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước; https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước, https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Sữa tươi có đủ béo không?|Có thể dùng sữa tươi nguyên kem hoặc loại phù hợp khẩu vị mà không cần bột kem., Sữa thực vật có pha được Earl Grey không?|Có. Chọn loại có hương nhẹ và kiểm tra nhãn., Sữa đặc có thay được sữa tươi không?|Có thể xây dựng công thức khác nhưng cần điều chỉnh nước và độ ngọt. -->
 
 # Trà sữa bá tước nên dùng sữa gì? So sánh sữa tươi, sữa đặc, bột kem và sữa thực vật

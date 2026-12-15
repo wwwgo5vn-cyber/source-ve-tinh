@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Hướng dẫn kiểm soát lượng caffeine khi pha trà bá tước, tính khẩu phần trà sữa và tránh những hiểu lầm về trà ủ lạnh. -->
 <!-- cover: /images/cach-pha-earl-grey-giam-caffeine-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/|Trà bá tước có gây mất ngủ không?, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Pha loãng trà có giảm caffeine không?|Chỉ giảm nồng độ nếu uống hết thì tổng lượng caffeine không đổi., Tráng trà có khử caffeine không?|Không phải cách khử caffeine đáng tin cậy., Cold brew có ít caffeine không?|Không thể kết luận nếu chưa biết nguyên liệu và công thức., Sữa có trung hòa caffeine không?|Không. -->
 
 # Cách pha Earl Grey để kiểm soát caffeine: Từ lượng lá đến khẩu phần

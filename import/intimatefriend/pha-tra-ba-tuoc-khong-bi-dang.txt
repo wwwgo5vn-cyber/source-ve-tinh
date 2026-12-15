@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Tìm nguyên nhân trà Earl Grey bị đắng, chát hoặc mất hương và học cách điều chỉnh nhiệt độ, tỷ lệ, thời gian ủ qua từng lần pha. -->
 <!-- cover: /images/pha-tra-ba-tuoc-khong-bi-dang-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Tại sao Earl Grey bị đắng?|Có thể do tỷ lệ lá cao hoặc chiết xuất quá lâu., Có cần dùng nước dưới 90°C không?|Không nhất thiết. Cần xem trà nền và hướng dẫn sản phẩm., Có nên tráng lá trà không?|Không bắt buộc., Trà ít chát có chắc ít caffeine không?|Không. Vị trà không phải phép đo caffeine. -->
 
 # Bí quyết pha trà bá tước không bị đắng chát, giữ trọn hương bergamot

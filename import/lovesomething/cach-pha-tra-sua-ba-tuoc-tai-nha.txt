@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Công thức trà sữa Earl Grey nóng và lạnh, London Fog, tỷ lệ cốt trà sữa đá và cách điều chỉnh vị béo, vị ngọt. -->
 <!-- cover: /images/cach-pha-tra-sua-ba-tuoc-tai-nha-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Trà sữa bá tước dùng bao nhiêu trà?|Thử 4g trà với 120ml nước và 80ml sữa., London Fog khác trà sữa thế nào?|Thường kết hợp Earl Grey với sữa nóng và vani., Sữa có làm mất caffeine không?|Không., Có thể dùng sữa thực vật không?|Có thể chọn loại hương nhẹ và điều chỉnh theo khẩu vị. -->
 
 # Cách pha trà sữa bá tước thơm đậm vị trà, béo vừa miệng

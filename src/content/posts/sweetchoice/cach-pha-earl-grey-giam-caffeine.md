@@ -224,6 +224,7 @@ Muốn kiểm soát caffeine khi pha trà bá tước, hãy tập trung vào lư
 <div class="xem-them-box">
 <p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
 <div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Trà bá tước có gây mất ngủ không?; https://traminhhoa.com/tra-ba-tuoc/</a></div>
+<div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/tra-ba-tuoc-co-gay-mat-ngu-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Trà bá tước có gây mất ngủ không?</a></div>
+<div class="xem-them-box__item">• <a href="https://traminhhoa.com/tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Khám phá trà bá tước tại Trà Minh Hòa</a></div>
 </div>
 </div>

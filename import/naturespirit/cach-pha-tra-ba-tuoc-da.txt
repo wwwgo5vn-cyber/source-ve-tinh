@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Công thức Earl Grey đá, cách tính lượng nước và đá, pha theo bình và điều chỉnh hương vị cam chanh tại nhà. -->
 <!-- cover: /images/cach-pha-tra-ba-tuoc-da-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà; https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/|Hướng dẫn cách pha trà bá tước tại nhà, https://traminhhoa.com/tra-ba-tuoc/|Khám phá trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Pha trà đá dùng bao nhiêu lá?|Có thể thử 4g với 150ml nước và 100g đá., Đá tan có làm nhạt trà không?|Có vì bổ sung nước vào cốt trà., Cold brew có ít caffeine không?|Không nhất thiết., Trà đá nên bảo quản thế nào?|Làm lạnh nhanh và giữ trong bình sạch ở ngăn mát không quá 4°C. -->
 
 # Cách pha trà bá tước đá ngon, không bị nhạt khi đá tan

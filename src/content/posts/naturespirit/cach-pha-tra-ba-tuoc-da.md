@@ -212,6 +212,7 @@ Muốn có một ly trà bá tước đá ngon, hãy xem đá là thành phần 
 <div class="xem-them-box">
 <p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
 <div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn cách pha trà bá tước tại nhà; https://traminhhoa.com/tra-ba-tuoc/</a></div>
+<div class="xem-them-box__item">• <a href="https://blog.traminhhoa.com/cach-pha-tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn cách pha trà bá tước tại nhà</a></div>
+<div class="xem-them-box__item">• <a href="https://traminhhoa.com/tra-ba-tuoc/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Khám phá trà bá tước tại Trà Minh Hòa</a></div>
 </div>
 </div>

@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Hướng dẫn xây dựng công thức cốt Earl Grey đậm vị, đo lượng cốt thực thu, thử nghiệm tỷ lệ và xử lý lỗi khi phối sữa. -->
 <!-- cover: /images/cach-u-cot-tra-ba-tuoc-pha-tra-sua-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước; https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước, https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Ủ cốt trà bá tước mấy phút?|Có thể thử 4 phút với nền hồng trà và ưu tiên hướng dẫn sản phẩm., Cốt trà nhạt phải làm sao?|Tăng lượng lá ở lần pha sau hoặc bổ sung cốt mới thay vì chỉ kéo dài thời gian ủ., Có cần ép bã trà không?|Không cần. Nên thống nhất phương pháp lọc để dễ lặp lại công thức. -->
 
 # Cách ủ cốt trà bá tước pha trà sữa: tỷ lệ, nhiệt độ và cách giữ hương bergamot

@@ -2,7 +2,7 @@
 <!-- date: 2026-12-15 -->
 <!-- excerpt: Hướng dẫn quy đổi công thức Earl Grey từ một ly sang nhiều ly, đo cốt thực thu, kiểm soát đá, topping, giá vốn và quy trình phục vụ. -->
 <!-- cover: /images/cong-thuc-tra-sua-ba-tuoc-pha-so-luong-lon-1.jpg -->
-<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước; https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
+<!-- xem_them: https://blog.traminhhoa.com/cach-lam-tra-sua-ba-tuoc/|Hướng dẫn cách làm trà sữa bá tước, https://traminhhoa.com/tra-ba-tuoc/|Tham khảo trà bá tước tại Trà Minh Hòa -->
 <!-- faq: Pha 1 lít trà sữa cần bao nhiêu trà?|Cần xác định một lít là hỗn hợp trước đá hay thành phẩm và đo cốt thực thu., Có thể nhân công thức theo số ly không?|Có thể dùng phép nhân làm điểm khởi đầu nhưng cần kiểm tra sản lượng và hương vị., Nên pha sẵn trà sữa hay cốt trà?|Tùy nhu cầu nhưng nên pha vừa đủ và kiểm soát điều kiện bảo quản lạnh. -->
 
 # Công thức trà sữa bá tước pha số lượng lớn: cách tính định lượng, giá vốn và chuẩn hóa từng ly
